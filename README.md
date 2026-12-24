@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi everyone, I'm FoxFischer 🎲
 
-<!--
-**FoxFischer/FoxFischer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer. Enjoy the process.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a software engineer. Open source believer. Based in Philadelphia USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`JavaScript` · `Swift` · `Kotlin & Android` · `Julia` · `Go & PostgreSQL` · `Python & FastAPI`.
+
+**What are you working on right now?**
+Exploring testing; Learning TypeScript and Dart; Building an open-source library.
+
+_Happy coding!_
